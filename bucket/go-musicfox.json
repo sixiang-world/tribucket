@@ -1,12 +1,12 @@
 {
-  "version": "5.1.0",
+  "version": "5.2.1",
   "description": "Terminal-based Netease Cloud Music client written in Go",
   "homepage": "https://github.com/go-musicfox/go-musicfox",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/go-musicfox/go-musicfox/releases/download/v5.1.0/go-musicfox_5.1.0_windows_amd64.zip",
-      "hash": "a931153dfbe7eb90493a3980094a68485ce131edc2e2893d5431b139c3b34be3"
+      "url": "https://github.com/go-musicfox/go-musicfox/releases/download/v5.2.1/go-musicfox_5.2.1_windows_amd64.zip",
+      "hash": "a5026d3ba6c50b09bcad4f6cfb3cd6d47f4bf8ebad3da20bf2f803272bf0ac51"
     }
   },
   "bin": [

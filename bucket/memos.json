@@ -1,12 +1,12 @@
 {
-  "version": "26.11.2",
+  "version": "26.11.3",
   "description": "Open-source, self-hosted note-taking tool built for quick capture",
   "homepage": "https://github.com/usememos/memos",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/usememos/memos/releases/download/26.11.2/memos_26.11.2_windows_amd64.zip",
-      "hash": "b7c8267e637db74c75f7caa00f60083c53d1f660a8c088e6f09eac1aa62eeb4f"
+      "url": "https://github.com/usememos/memos/releases/download/26.11.3/memos_26.11.3_windows_amd64.zip",
+      "hash": "e888cedcaa5460f02f9c5c829ca39a7fdac38459a487360f0c0293bdd64150b1"
     }
   },
   "bin": [

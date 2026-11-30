@@ -1,16 +1,16 @@
 {
-  "version": "0.6.0",
+  "version": "0.6.1",
   "description": "Unofficial safety-first QQ Mail CLI for scripts and AI agents",
   "homepage": "https://github.com/sixiang-world/qqmail-cli",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/sixiang-world/qqmail-cli/releases/download/v0.6.0/qqmail-cli_0.6.0_windows_amd64.zip",
-      "hash": "863d74a2cb7c016bd89b919e1ee701b611aeef242214dbb3f7897d13b62b311f"
+      "url": "https://github.com/sixiang-world/qqmail-cli/releases/download/v0.6.1/qqmail-cli_0.6.1_windows_amd64.zip",
+      "hash": "b6047c946dbee9702586480d22a166d4f18db896f44cf5255601728514cb3f57"
     },
     "arm64": {
-      "url": "https://github.com/sixiang-world/qqmail-cli/releases/download/v0.6.0/qqmail-cli_0.6.0_windows_arm64.zip",
-      "hash": "e4f66b1040e40b51e70996de7914cbd506b47b379f55db2fa54f5bcc4aa1057c"
+      "url": "https://github.com/sixiang-world/qqmail-cli/releases/download/v0.6.1/qqmail-cli_0.6.1_windows_arm64.zip",
+      "hash": "6b17ac1d179d6ab83bd10837939e781906ed30cb77c1236fcbbd05f74b459ff7"
     }
   },
   "bin": [

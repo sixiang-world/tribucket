@@ -1,24 +1,24 @@
 class Icloudpd < Formula
   desc "A command-line tool to download photos from iCloud"
   homepage "https://github.com/icloud-photos-downloader/icloud_photos_downloader"
-  version "1.34.0"
+  version "1.35.0"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.34.0/icloud-1.34.0-macos-amd64"
-      sha256 "502ae61035acbf6817c88e8bec24db3fe493b305c29861e1f809ace3a54269bf"
+      url "https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.35.0/icloud-1.35.0-macos-amd64"
+      sha256 "4831021aeb5bd42dfcf8bb275022b6687599f2c49bf850779ca7f411a4de95ad"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.34.0/icloud-1.34.0-linux-arm64"
-      sha256 "25fb2d6621186ff93f0b5f4a43387fafc6b229f1223c21ce5eef8068d8fea499"
+      url "https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.35.0/icloud-1.35.0-linux-arm64"
+      sha256 "d0843286d96bb329f4a1613cd6013eade200bf22a6d6eb22573454a733dddd6b"
     end
     on_intel do
-      url "https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.34.0/icloud-1.34.0-linux-amd64"
-      sha256 "7118c06638b9190fc51ff27fc385ebb914490ae3b2e7bf6917c91cc45b128288"
+      url "https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.35.0/icloud-1.35.0-linux-amd64"
+      sha256 "9c27f33ba6bbbe57dc32971bdffc84d2bd22ac14259039ff276da07f75ed662c"
     end
   end
 

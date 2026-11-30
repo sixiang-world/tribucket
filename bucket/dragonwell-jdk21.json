@@ -1,12 +1,12 @@
 {
-  "version": "21.0.13.0.13+9",
+  "version": "21.0.13.1.14+2",
   "description": "Alibaba Dragonwell - downstream distribution of OpenJDK",
   "homepage": "https://www.aliyun.com/product/dragonwell",
   "license": "GPL-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/dragonwell-project/dragonwell21/releases/download/dragonwell-extended-21.0.13.0.13%2B9_jdk-21.0.13-ga/Alibaba_Dragonwell_Extended_21.0.13.0.13.9_x64_windows.zip",
-      "hash": "14d87653760d421b06b72fbfb75ec2f8c72dc90b2e1e377768d9495af9ca15a4"
+      "url": "https://github.com/dragonwell-project/dragonwell21/releases/download/dragonwell-extended-21.0.13.1.14%2B2_jdk-21.0.13.1-ga/Alibaba_Dragonwell_Extended_21.0.13.1.14.2_x64_windows.zip",
+      "hash": "bf0f6ffd08d6003b37c35de3f84d3ab7e7d52db0231a52aa3d1d3c2342882336"
     }
   },
   "bin": [
@@ -18,7 +18,7 @@
   "autoupdate": {
     "architecture": {
       "64bit": {
-        "url": "https://github.com/dragonwell-project/dragonwell21/releases/download/dragonwell-extended-21.0.13.0.13%2B9_jdk-21.0.13-ga/Alibaba_Dragonwell_Extended_21.0.13.0.13.9_x64_windows.zip"
+        "url": "https://github.com/dragonwell-project/dragonwell21/releases/download/dragonwell-extended-21.0.13.1.14%2B2_jdk-21.0.13.1-ga/Alibaba_Dragonwell_Extended_21.0.13.1.14.2_x64_windows.zip"
       }
     }
   }
