@@ -1,12 +1,12 @@
 {
-  "version": "3.3.4",
+  "version": "3.3.5",
   "description": "AI video translation and dubbing tool powered by LLMs",
   "homepage": "https://github.com/KrillinAI/KrillinAI",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/krillinai/OpenCreator/releases/download/v3.3.4/KrillinAI-CLI-3.3.4-win-x64.zip",
-      "hash": "3f8cb8a92074c784b7736f1531c2bc5807abb966daa98f9ff9d375dacea97e53"
+      "url": "https://github.com/krillinai/OpenCreator/releases/download/v3.3.5/KrillinAI-CLI-3.3.5-win-x64.zip",
+      "hash": "8ba7323cf428de2b16d52a13e581223104e6348509e8d0f4235fc3d7d6028158"
     }
   },
   "bin": [
