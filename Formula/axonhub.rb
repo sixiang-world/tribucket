@@ -1,28 +1,28 @@
 class Axonhub < Formula
   desc "Open-source AI Gateway — call 100+ LLMs with failover and load balancing"
   homepage "https://github.com/looplj/axonhub"
-  version "1.0.0-rc.5"
+  version "1.0.0-rc.6"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/looplj/axonhub/releases/download/v1.0.0-rc.5/axonhub_1.0.0-rc.5_darwin_arm64.zip"
-      sha256 "7bdf1541e6d1d7430f5277049fc5d76282cd93615de85465be2430b2f49d70c7"
+      url "https://github.com/looplj/axonhub/releases/download/v1.0.0-rc.6/axonhub_1.0.0-rc.6_darwin_arm64.zip"
+      sha256 "fc6db53575bd841ff103f9d7791d6b969042a9ea6acc4af4b58726edb6f4d913"
     end
     on_intel do
-      url "https://github.com/looplj/axonhub/releases/download/v1.0.0-rc.5/axonhub_1.0.0-rc.5_darwin_amd64.zip"
-      sha256 "1f98b15f6c3476ab93359c71b7cff3eb3f95d44a36f59df7a3acdd4f5f2136fc"
+      url "https://github.com/looplj/axonhub/releases/download/v1.0.0-rc.6/axonhub_1.0.0-rc.6_darwin_amd64.zip"
+      sha256 "e2d17f63a3197aec9ca6d8788e5b671a172ee03141148e8d1e6b4782d4037d86"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/looplj/axonhub/releases/download/v1.0.0-rc.5/axonhub_1.0.0-rc.5_linux_arm64.zip"
-      sha256 "6ded5fd2cd129fb2eb1c935bd753c9423d251491f4344ce7aaab86cc633be08e"
+      url "https://github.com/looplj/axonhub/releases/download/v1.0.0-rc.6/axonhub_1.0.0-rc.6_linux_arm64.zip"
+      sha256 "05e8be7146770e7ee0bf8a9075d964aaaa6417ebaa7ad431af0f226004fe1269"
     end
     on_intel do
-      url "https://github.com/looplj/axonhub/releases/download/v1.0.0-rc.5/axonhub_1.0.0-rc.5_linux_amd64.zip"
-      sha256 "537512fe17c01ad917d702c12de33386563df2d3f1ffd6f4cf96bb26fd3ed3d4"
+      url "https://github.com/looplj/axonhub/releases/download/v1.0.0-rc.6/axonhub_1.0.0-rc.6_linux_amd64.zip"
+      sha256 "3e195345a3496f6a8e7ef3708f42d29d34a91530cb7dec3aebece27121947df0"
     end
   end
 

@@ -1,28 +1,28 @@
 class GoMusicfox < Formula
   desc "Terminal-based Netease Cloud Music client written in Go"
   homepage "https://github.com/go-musicfox/go-musicfox"
-  version "5.3.1"
+  version "5.4.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/go-musicfox/go-musicfox/releases/download/v5.3.1/go-musicfox_5.3.1_darwin_arm64.zip"
-      sha256 "20ebff7a79f3e257224e419a6fb585a565bbc05ae2d0b13add323768c3f9b3ce"
+      url "https://github.com/go-musicfox/go-musicfox/releases/download/v5.4.0/go-musicfox_5.4.0_darwin_arm64.zip"
+      sha256 "25731e151df26cd99e1d75f95b2b5e8e267b234c4da6db8d2f91292a5178dbb8"
     end
     on_intel do
-      url "https://github.com/go-musicfox/go-musicfox/releases/download/v5.3.1/go-musicfox_5.3.1_darwin_amd64.zip"
-      sha256 "d7e250115b58b94d36ea36e4d154f2071f8a1ec7f5b4d5191de52972267ad47b"
+      url "https://github.com/go-musicfox/go-musicfox/releases/download/v5.4.0/go-musicfox_5.4.0_darwin_amd64.zip"
+      sha256 "e0c7d534e0a931f29dbad3fac1bb4765dcfa60fafe30871dd1be0a05e1a78077"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/go-musicfox/go-musicfox/releases/download/v5.3.1/go-musicfox_5.3.1_linux_arm64.apk"
-      sha256 "12e6a18089ad70b06df3d51110dd2b02c2e5158099f14105820e4fd495d1c015"
+      url "https://github.com/go-musicfox/go-musicfox/releases/download/v5.4.0/go-musicfox_5.4.0_linux_arm64.apk"
+      sha256 "183f47deb4e7e88772c438d555b107e733d6f4190e2f485c5219fb245b781a45"
     end
     on_intel do
-      url "https://github.com/go-musicfox/go-musicfox/releases/download/v5.3.1/go-musicfox_5.3.1_linux_amd64.apk"
-      sha256 "ec80430f7a4b6fe79c0dc77739d2feed12bcefe3c194f0647038f25afb8395c2"
+      url "https://github.com/go-musicfox/go-musicfox/releases/download/v5.4.0/go-musicfox_5.4.0_linux_amd64.apk"
+      sha256 "816369e88e4c9c9a74a3244df144a600b88e663fd35d9829f188cdc961d54ce2"
     end
   end
 

@@ -1,17 +1,17 @@
 {
-  "version": "1.35.0",
+  "version": "1.36.2",
   "description": "A command-line tool to download photos from iCloud",
   "homepage": "https://github.com/icloud-photos-downloader/icloud_photos_downloader",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.35.0/icloud-1.35.0-windows-amd64.exe",
-      "hash": "af6ab8549d81eb1734934d800749d1cc444635ef870e03908a291f4f8229b904"
+      "url": "https://github.com/icloud-photos-downloader/icloud_photos_downloader/releases/download/v1.36.2/icloud-1.36.2-windows-amd64.exe",
+      "hash": "daef5ad03d9d20ea4c6e4f06098354d2a9d3ce4c7b4855ec25b7bc7875b38dda"
     }
   },
   "bin": [
     [
-      "icloud-1.35.0-windows-amd64.exe",
+      "icloud-1.36.2-windows-amd64.exe",
       "icloudpd"
     ]
   ],
